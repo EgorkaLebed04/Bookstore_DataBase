@@ -59,6 +59,7 @@ def open_db():
     finally:
         session.close()
 
+
 def find_publisher():
     DSN = f"postgresql://{user}:{password}@{host}:{port}/{database}"
     engine = sqlalchemy.create_engine(DSN)
